@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+body{
+    background-color: black;
+    font-family: poppins;
+}
+
+
+.nike{
+    height: 40px;
+    
+}
+
+/*nav*/
+.nav{
+    color: black;
+}
+nav a i{
+    color: white;
+    
+}
+
+
+/*left*/
+
+.left{
+    padding-left: 6px;
+}
+
+/*right*/
+
+.right{
+    background-color: 6e7f6a;
+    
+}
+s{
+    align-items: flex-end;
+}
+
+/*text*/
+
+.paragraph{
+    font-size: 12px;
+}
+
+/*buttons*/
+
+.btn{
+    background-color: rgb(21, 83, 36);
+    color: black;
+    transition: 0.5 ease;
+
+}
+
+.right{
+    background-color:  rgb(21, 83, 36);
+    height: 100vh;
+    padding-top: 150px;
+   
+    
+    
+}
+
+.img{
+    transform: rotate(-20deg);
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.img:hover{
+    transform: rotate(0);
+}
+
+
+.small-shoes-div {
+    margin-top: 20px;
+    
+}
+.small-shoes-div img {
+  
+    transform: rotate(-20deg);
+    transition: 0.5s ease;
+    cursor: pointer;
+   
+}
+
+
+.small-shoes-div img:hover{
+    
+    transform: rotate(0);
+}
+
+
+
+.small-shoes-div:nth-child(1){
+     background-color: black;
+     height: 80px;
+     
+}
+
+.small-shoes-div:nth-child(2){
+     background-color: rgb(11, 0, 56);
+     height: 80px;
+     
+}
+
+.small-shoes-div:nth-child(3){
+     background-color: rgb(70, 1, 51);
+     height: 80px;
+     
+}
+
+.small-shoes-div:nth-child(4){
+     background-color: rgb(65, 0, 0);
+     height: 80px;
+     
+}
+
+
+
+
